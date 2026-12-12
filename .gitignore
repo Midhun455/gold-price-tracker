@@ -1,0 +1,12 @@
+# Environment files (never commit real keys)
+.env.local
+.env.*.local
+.env
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
